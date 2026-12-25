@@ -5,4 +5,4 @@ compatibility_date = "2026-12-25"
 [[d1_databases]]
 binding = "DB"
 database_name = "niti-seva-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "2b644236-9f40-4986-a454-b65af86fd262"
