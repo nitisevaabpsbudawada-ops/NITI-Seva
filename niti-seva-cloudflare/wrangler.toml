@@ -6,3 +6,5 @@ compatibility_date = "2026-12-25"
 binding = "DB"
 database_name = "niti-seva-db"
 database_id = "2b644236-9f40-4986-a454-b65af86fd262"
+[assets]
+directory = "./dist"
